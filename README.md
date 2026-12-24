@@ -1,6 +1,8 @@
 [![deploy_rshinyapp](https://github.com/aramos8/pmdd_pubmed/actions/workflows/deploy_rshinyapp.yml/badge.svg)](https://github.com/aramos8/pmdd_pubmed/actions/workflows/deploy_rshinyapp.yml)
 
-# PMDD Publications in Pubmed
+#**DEPRECATED REPO: This repository is no longer maintained, an updated version is available in [pmdd_pubmed_dbt](https://github.com/aramos8/pmdd_pubmed_dbt)
+
+# PMDD Publications in Pubmed [DEPRECATED]
 
 This project builds a dashboard with a summary of the scientific publications available for PMDD research. 
 
