@@ -1,6 +1,6 @@
 [![deploy_rshinyapp](https://github.com/aramos8/pmdd_pubmed/actions/workflows/deploy_rshinyapp.yml/badge.svg)](https://github.com/aramos8/pmdd_pubmed/actions/workflows/deploy_rshinyapp.yml)
 
-#**DEPRECATED REPO: This repository is no longer maintained, an updated version is available in [pmdd_pubmed_dbt](https://github.com/aramos8/pmdd_pubmed_dbt)
+# **DEPRECATED REPO: This repository is no longer maintained, an updated version is available in [pmdd_pubmed_dbt](https://github.com/aramos8/pmdd_pubmed_dbt)**
 
 # PMDD Publications in Pubmed [DEPRECATED]
 
